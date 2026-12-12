@@ -9,7 +9,15 @@ Shows the resolution the Apple TV app on your Mac is actually streaming right no
 
 ## Install
 
-You need an Apple silicon Mac, macOS 13 or later, an admin account and the Xcode command line tools (`xcode-select --install`).
+You need an Apple silicon Mac, macOS 13 or later and an admin account.
+
+1. Download the zip from the [latest release](https://github.com/4o4x/TVQuality/releases/latest) and open it.
+2. Move `TVQuality.app` to your Applications folder and open it.
+3. The app is not notarized by Apple, so macOS blocks it the first time. Go to **System Settings → Privacy & Security**, scroll down and click **Open Anyway**. You only do this once.
+
+### Build from source
+
+This needs the Xcode command line tools (`xcode-select --install`).
 
 ```bash
 git clone https://github.com/4o4x/TVQuality.git
