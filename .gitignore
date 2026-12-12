@@ -1,0 +1,4 @@
+.DS_Store
+# made by build.sh
+TVQuality.app/
+.build.*/
